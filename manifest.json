@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "version": "202612252220",
- "generatedAt": "2026-12-25T22:20:55+00:00",
+ "version": "202612260359",
+ "generatedAt": "2026-12-26T03:59:32+00:00",
  "files": {
   "news.json": {
-   "sha256": "62ebd1408f770c96de2bf6ff031c0194cbf3b639e0406de8e498c1e15e180987",
-   "size": 28992,
+   "sha256": "28a9f25becb470dd6d0b27e8771288898b6c4ee0f8c4086e44d5078cf3cd5742",
+   "size": 28993,
    "items": 60
   }
  }
